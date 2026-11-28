@@ -36,12 +36,17 @@ set08/            ← 8세트 (5문제, 하루치) — 2차원 리스트, BFS/DF
   problems.md
   solution08.py
   test_set08.py
+set09/            ← 9세트 (5문제, 하루치) — 그리디, 구현/시뮬레이션
+  problems.md
+  solution09.py
+  test_set09.py
 answers/          ← 모범 답안 (다 풀고 나서 확인하세요)
   answer04.py
   answer05.py
   answer06.py
   answer07.py
   answer08.py
+  answer09.py
 .github/workflows/python-test.yml  ← 자동 채점 설정
 .gitignore        ← 올리지 않을 파일 목록
 ```
