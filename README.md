@@ -44,6 +44,10 @@ set10/            ← 10세트 (5문제, 하루치) — 문자열, 완전탐색
   problems.md
   solution10.py
   test_set10.py
+set11/            ← 11세트 (5문제, 하루치) — 집합, 딕셔너리, 위상 정렬
+  problems.md
+  solution11.py
+  test_set11.py
 answers/          ← 모범 답안 (다 풀고 나서 확인하세요)
   answer04.py
   answer05.py
@@ -52,6 +56,7 @@ answers/          ← 모범 답안 (다 풀고 나서 확인하세요)
   answer08.py
   answer09.py
   answer10.py
+  answer11.py
 .github/workflows/python-test.yml  ← 자동 채점 설정
 .gitignore        ← 올리지 않을 파일 목록
 ```
@@ -59,7 +64,7 @@ answers/          ← 모범 답안 (다 풀고 나서 확인하세요)
 ---
 
 ## 매일 공부: `dayNN/` 폴더
-`set01`~`set10`과 별개로, 매일 아침 30분 분량의 파이썬 공부거리가 `day01`, `day02`, … 폴더로 올라와요. 난이도는 조금씩 올라가요.
+`set01`~`set11`과 별개로, 매일 아침 30분 분량의 파이썬 공부거리가 `day01`, `day02`, … 폴더로 올라와요. 난이도는 조금씩 올라가요.
 
 ```
 day01/
