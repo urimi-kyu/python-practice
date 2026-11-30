@@ -4,22 +4,31 @@
 
 def swap(a, b):
     """1. 두 값의 순서를 바꾼 튜플 (b, a)"""
-    pass
+    A,B = a,b
+    A,B = B,A
+    return (B,A) 
 
 
 def format_profile(name, age, city):
     """2. "이름: 민수 / 나이: 20세 / 도시: 서울" 모양의 문자열"""
-    pass
+    return print(f"이름:{name} / 나이:{age} / 도시:{city}")
 
 
 def seconds_to_hms(seconds):
     """3. 초를 "H시간 M분 S초" 문자열로"""
-    pass
+    hour = seconds // 3600
+    minutes = (seconds % 3600) // 60
+    sec = seconds % 60
+    return print(f"{hour}시간 {minutes}분 {sec}초")
 
 
 def sum_of_line(line):
     """4. 공백으로 구분된 숫자 문자열의 합"""
-    pass
+    ex = map(int,line.split())
+    sum = 0
+    for i in ex:
+        sum += i
+    return print(sum)
 
 
 # ---------------- 채점 (아래는 고치지 않아도 됩니다) ----------------
