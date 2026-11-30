@@ -7,17 +7,9 @@
 
 def absolute_value(n):
     """1. 절댓값 (abs() 사용 금지)"""
-    ans = 0
-    if n > 0:
-        while(n != 0):
-            ans += 1
-            n -= 1
-    elif n < 0:
-        while(n != 0):
-            ans += 1
-            n += 1
-    else:
-        return ans
+    if n < 0:
+        return -n
+    return n
 
 
 
