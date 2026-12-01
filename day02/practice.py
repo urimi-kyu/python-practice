@@ -4,23 +4,52 @@
 
 def grade(score):
     """1. 점수를 등급 문자열("A"~"F")로"""
-    pass
+    if score >= 90:
+        return "A"
+    elif score >= 80:
+        return "B"
+    elif score >= 70:
+        return "C"
+    elif score >= 60:
+        return "D"
+    else:
+        return "F"
+
 
 
 def is_leap_year(year):
     """2. 윤년이면 True, 아니면 False"""
-    pass
+    return year % 4 == 0 and (year % 100 != 0 or year % 400 == 0 )
 
 
 def fizzbuzz(n):
     """3. "FizzBuzz" / "Fizz" / "Buzz" / 숫자 문자열"""
-    pass
+    if n % 3 == 0:
+                if n % 5 == 0:
+                    return "FizzBuzz"
+                else:
+                    return "Fizz"
+    elif n % 5 == 0:
+        return "Buzz"
+    else:
+        return str(n)
+    
+    
+    
 
 
 def time_label(seconds):
     """4. 초를 "S초" / "M분 S초" / "H시간 M분 S초"로 (음수·0은 따로 처리)"""
-    pass
-
+    if seconds < 0:
+        return "잘못된 입력"
+    elif seconds == 0:
+        return "없음"
+    elif seconds < 60:
+        return f"{seconds}초"
+    elif seconds < 3600:
+        return f"{seconds//60}분 {(seconds % 60)}초"
+    else:
+        return f"{seconds//3600}시간 {(seconds%3600)//60}분 {(seconds % 3600) % 60}초"
 
 # ---------------- 채점 (아래는 고치지 않아도 됩니다) ----------------
 CASES = [
