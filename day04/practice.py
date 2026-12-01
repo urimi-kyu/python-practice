@@ -4,22 +4,52 @@
 
 def count_vowels(s):
     """1. 모음(a, e, i, o, u) 개수 (대소문자 구분 없음)"""
-    pass
-
+    total = 0
+    s = s.lower()
+    for ch in s:
+        if ch in "a,e,i,o,u":
+            total += 1
+    return total
 
 def is_palindrome(s):
     """2. 회문이면 True (대소문자·공백 무시)"""
-    pass
-
+    s_sort = s.lower()
+    s_sort = s_sort.replace(" ","") 
+    if s_sort == s_sort[::-1]:
+        return True
+    else:
+        return False
+     
 
 def capitalize_words(sentence):
     """3. 각 단어의 첫 글자만 대문자로, 단어 사이는 공백 한 칸"""
-    pass
-
+    sentence = sentence.split()
+    sentence_li =[]
+    for word in sentence:
+        sentence_li.append(word[0].upper() + word[1::].lower())
+    ans = " ".join(sentence_li)
+    return ans
 
 def compress(s):
     """4. 연속 문자 압축: "aaabcc" → "a3b1c2" """
-    pass
+    k = len(s)
+    result = ""
+    if s =="":
+        return result
+    else:
+        current = s[0]
+        count = 0
+        for i in range(k):
+            if s[i] == current:
+                count += 1
+            else:
+                result += (str(current) + str(count))
+                current = s[i]
+                count = 1
+                continue
+        result += (str(current) + str(count))
+    return result
+
 
 
 # ---------------- 채점 (아래는 고치지 않아도 됩니다) ----------------

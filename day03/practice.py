@@ -4,22 +4,47 @@
 
 def sum_to_n(n):
     """1. 1부터 n까지의 합"""
-    pass
+    total = 0
+    for i in range(n+1):
+        total += i
+    return total
 
 
 def count_multiples(limit, k):
     """2. 1~limit 중 k의 배수 개수"""
-    pass
+    total = 0
+    for i in range(1,limit +1,1):
+        if i % k == 0:
+            total += 1
+    return total
 
 
 def digit_sum(n):
     """3. 각 자리 숫자의 합 (while 사용)"""
-    pass
+    total =0
+    while(n != 0):
+        total += n %10
+        n = n // 10
+    return total
 
 
 def fizzbuzz_list(n):
     """4. 1부터 n까지 FizzBuzz 결과를 담은 문자열 리스트"""
-    pass
+    ans = []
+    if n == 0:
+        return ans
+    else:
+        for i in range(1,n+1,1):
+            if i % 3 == 0:
+                if i % 5 == 0:
+                    ans.append("FizzBuzz")
+                else:
+                    ans.append("Fizz")
+            elif i % 5 == 0:
+                ans.append("Buzz")
+            else:
+                ans.append(f"{i}")
+        return ans
 
 
 # ---------------- 채점 (아래는 고치지 않아도 됩니다) ----------------
