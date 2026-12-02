@@ -4,22 +4,48 @@
 
 def swap_ends(nums):
     """1. 첫 원소와 마지막 원소를 바꾼 새 리스트 (원본은 그대로)"""
-    pass
+    
+    if len(nums) <= 1:
+        return nums
+    else:
+        A = nums.copy()
+        last = A.pop()
+        A.append(A[0])
+        A[0] = last
+        return A
 
 
 def remove_duplicates(nums):
     """2. 중복 제거, 처음 나온 순서 유지"""
-    pass
+    ans = []
+    for i in nums:
+        if i not in ans:
+            ans.append(i)
+    return ans
 
 
 def second_largest(nums):
     """3. 서로 다른 값 중 두 번째로 큰 값 (없으면 None)"""
-    pass
+    nums_list = []
+    for i in nums:
+        if i not in nums_list:
+            nums_list.append(i)
+    if len(nums_list) < 2:
+        return None
+    else:
+        nums_list.remove(max(nums_list))
+        return max(nums_list)
 
 
 def longest_word(sentence):
     """4. 가장 긴 단어 (길이가 같으면 먼저 나온 것, 없으면 "")"""
-    pass
+    ans = ""
+    sentences = sentence.split()
+    for word in sentences:
+        if len(word) > len(ans):
+            ans = word
+    return ans
+
 
 
 # ---------------- 채점 (아래는 고치지 않아도 됩니다) ----------------
