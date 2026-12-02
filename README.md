@@ -4,64 +4,12 @@ PyCharm으로 문제를 풀고 **GitHub Desktop**으로 올리면, **GitHub가 �
 채점은 GitHub 서버에서 하기 때문에 내 PC에 따로 설치할 것은 없어요.
 
 ```
-set01/
+set01/            ← 1세트 (2문제, 하루치) — 반복문, 문자열 기초
   problems.md     ← 문제 설명
   solution01.py   ← 여기에 코드를 작성
   test_set01.py   ← 채점 파일 (고치지 마세요)
-set02/            ← 2세트 (20문제) — 파일 구성은 1세트와 같아요
-  problems.md
-  solution02.py
-  test_set02.py
-set03/            ← 3세트 (20문제) — 알고리즘, 튜플, 딕셔너리 리스트
-  problems.md
-  solution03.py
-  test_set03.py
-set04/            ← 4세트 (5문제, 하루치) — Counter, 딕셔너리, 에라토스테네스의 체
-  problems.md
-  solution04.py
-  test_set04.py
-set05/            ← 5세트 (5문제, 하루치) — 스택, 큐, deque
-  problems.md
-  solution05.py
-  test_set05.py
-set06/            ← 6세트 (5문제, 하루치) — 정렬과 key, 이진 탐색
-  problems.md
-  solution06.py
-  test_set06.py
-set07/            ← 7세트 (5문제, 하루치) — 슬라이딩 윈도우, 누적합
-  problems.md
-  solution07.py
-  test_set07.py
-set08/            ← 8세트 (5문제, 하루치) — 2차원 리스트, BFS/DFS 기초
-  problems.md
-  solution08.py
-  test_set08.py
-set09/            ← 9세트 (5문제, 하루치) — 그리디, 구현/시뮬레이션
-  problems.md
-  solution09.py
-  test_set09.py
-set10/            ← 10세트 (5문제, 하루치) — 문자열, 완전탐색
-  problems.md
-  solution10.py
-  test_set10.py
-set11/            ← 11세트 (5문제, 하루치) — 집합, 딕셔너리, 위상 정렬
-  problems.md
-  solution11.py
-  test_set11.py
-set12/            ← 12세트 (5문제, 하루치) — 리스트, 투 포인터, 구간 합치기
-  problems.md
-  solution12.py
-  test_set12.py
 answers/          ← 모범 답안 (다 풀고 나서 확인하세요)
-  answer04.py
-  answer05.py
-  answer06.py
-  answer07.py
-  answer08.py
-  answer09.py
-  answer10.py
-  answer11.py
-  answer12.py
+  answer01.py
 .github/workflows/python-test.yml  ← 자동 채점 설정
 .gitignore        ← 올리지 않을 파일 목록
 ```
