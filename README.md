@@ -8,8 +8,13 @@ set01/            ← 1세트 (2문제, 하루치) — 반복문, 문자열 기�
   problems.md     ← 문제 설명
   solution01.py   ← 여기에 코드를 작성
   test_set01.py   ← 채점 파일 (고치지 마세요)
+set02/            ← 2세트 (2문제, 하루치) — 리스트 기초
+  problems.md
+  solution02.py
+  test_set02.py
 answers/          ← 모범 답안 (다 풀고 나서 확인하세요)
   answer01.py
+  answer02.py
 .github/workflows/python-test.yml  ← 자동 채점 설정
 .gitignore        ← 올리지 않을 파일 목록
 ```
