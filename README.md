@@ -12,9 +12,14 @@ set02/            ← 2세트 (2문제, 하루치) — 리스트 기초
   problems.md
   solution02.py
   test_set02.py
+set03/            ← 3세트 (2문제, 하루치) — 딕셔너리, set 기초
+  problems.md
+  solution03.py
+  test_set03.py
 answers/          ← 모범 답안 (다 풀고 나서 확인하세요)
   answer01.py
   answer02.py
+  answer03.py
 .github/workflows/python-test.yml  ← 자동 채점 설정
 .gitignore        ← 올리지 않을 파일 목록
 ```
