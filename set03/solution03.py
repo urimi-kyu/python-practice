@@ -5,9 +5,18 @@
 
 def most_common_char(s):
     """1. s에서 가장 많이 나온 문자 (동률이면 사전순으로 가장 앞선 문자)"""
-    pass
+    ex = {}
+    for ch in s:
+        if ch not in ex:
+            ex[ch] =0
+        ex[ch] += 1
+    keys = sorted(ex)
+    answer = max(keys,key = ex.get)
+    return answer
 
 
 def common_count(a, b):
     """2. a와 b에 모두 들어 있는 서로 다른 값의 개수"""
-    pass
+    A = set(a) & set(b)
+    answer = len(A)
+    return answer

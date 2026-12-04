@@ -4,22 +4,54 @@
 
 def fizzbuzz_list(n):
     """1. 1부터 n까지, 15의 배수는 "FizzBuzz", 3의 배수는 "Fizz", 5의 배수는 "Buzz", 나머지는 숫자 그대로"""
-    pass
+    answer = []
+    for i in range(1,n+1):
+        if i % 3 == 0:
+            if i % 5 == 0:
+                answer.append("FizzBuzz")
+            else:
+                answer.append("Fizz")
+        elif i % 5 == 0:
+            answer.append("Buzz")
+        else:
+            answer.append(i)
+    return answer
+        
+
 
 
 def count_vowels(text):
     """2. text 안의 모음(a, e, i, o, u) 개수 (대소문자 구분 없이)"""
-    pass
+    answer = 0
+    text = text.lower()
+    for ch in text:
+        if ch in "aeiou":
+            answer += 1
+    return answer
 
 
 def unique_words(sentence):
     """3. 소문자로 바꾼 단어들을 중복 없이 사전순으로 정렬한 리스트"""
-    pass
+    A = sentence.lower().split()
+    ex = []
+    for i in A:
+        if i not in ex:
+            ex.append(i)
+    ex.sort()
+    return ex
+
 
 
 def transpose(grid):
-    """4. 2차원 리스트의 행과 열을 바꾼 새 2차원 리스트"""
-    pass
+    if len(grid) == 0:
+        return []
+    result = []
+    for c in range(len(grid[0])):
+        new_row = []
+        for row in grid:
+            new_row.append(row[c])
+        result.append(new_row)
+    return result
 
 
 # ---------------- 채점 (아래는 고치지 않아도 됩니다) ----------------
