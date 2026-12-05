@@ -4,22 +4,37 @@
 
 def min_max(nums):
     """1. nums(숫자 1개 이상)의 (최솟값, 최댓값) 튜플"""
-    pass
+    return min(nums),max(nums)
 
 
 def word_count(sentence):
     """2. 소문자로 바꾼 단어 → 나온 횟수 딕셔너리"""
-    pass
+    lower_sentence = sentence.lower().split()
+    ans = {}
+    for word in lower_sentence:
+        if word not in ans:
+            ans[word] = 0
+        ans[word] += 1
+    return ans
 
 
 def common_items(a, b):
     """3. a와 b에 모두 있는 값을 중복 없이 오름차순 리스트로"""
-    pass
+    set_a = set(a)
+    set_b = set(b)
+    intersection = set_a & set_b
+    ans = list(sorted(intersection))
+    return ans
 
 
 def group_by_length(words):
     """4. 글자 수 → 그 길이의 단어 리스트(나온 순서대로) 딕셔너리"""
-    pass
+    ans = {}
+    for word in words:
+        if len(word) not in ans:
+            ans[len(word)] = []
+        ans[len(word)].append(word)
+    return ans
 
 
 # ---------------- 채점 (아래는 고치지 않아도 됩니다) ----------------
