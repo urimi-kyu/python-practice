@@ -4,22 +4,44 @@
 
 def greet(name, greeting="안녕하세요"):
     """1. "인사말, 이름님!" 문자열 (greeting 기본값은 "안녕하세요")"""
-    pass
+    return f"{greeting}, {name}님!"
 
 
 def most_frequent(nums):
     """2. 가장 많이 나온 값 (횟수가 같으면 더 작은 값)"""
-    pass
+    ex = {}
+    for num in nums:
+        if num not in ex:
+            ex[num] = 0
+        ex[num] += 1
+    A = sorted(ex)
+    return max(ex, key = ex.get)
 
 
 def describe(nums):
     """3. (개수, 합, 평균) 튜플 — 평균은 소수 둘째 자리 반올림, 빈 리스트는 (0, 0, 0.0)"""
-    pass
+   
+    if nums:
+            K = len(nums)
+            total = sum(nums)
+            avg = total / K
+            return K, total, round(avg,2)
+    else:
+        return 0, 0, 0.0
+    
 
 
 def clamp_all(nums, low=0, high=100):
     """4. 각 값을 low~high 범위로 맞춘 새 리스트"""
-    pass
+    answer = []
+    for i in nums:
+        if i < low:
+            answer.append(low)
+        elif i > high:
+            answer.append(high)
+        else:
+            answer.append(i)
+    return answer
 
 
 # ---------------- 채점 (아래는 고치지 않아도 됩니다) ----------------
