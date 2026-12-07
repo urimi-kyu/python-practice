@@ -4,22 +4,36 @@
 
 def head_tail(items, n):
     """1. (앞에서 n개, 뒤에서 n개) 튜플 — n 은 1 이상"""
-    pass
+    answer = []
+    answer.append(items[:n:])
+    answer.append(items[-n::])
+    return tuple(answer)
 
 
 def is_palindrome(text):
     """2. 대소문자·공백을 무시하고 회문이면 True"""
-    pass
+    text = text.lower().replace(" ","")
+    if text == text[::-1]:
+        return True
+    else:
+        return False
 
 
 def chunk(nums, size=2):
     """3. size 개씩 잘라 리스트의 리스트로 (size 기본값 2)"""
-    pass
+    answer = []
+    for i in range(0,len(nums),size):
+        answer.append(nums[i:i+size:])
+    return answer
 
 
 def rotate_left(nums, k):
     """4. 왼쪽으로 k칸 회전한 새 리스트 (k 는 길이보다 클 수 있음)"""
-    pass
+    if len(nums) == 0:
+        return []
+    else:
+        k %= len(nums)
+        return nums[k:] + nums[:k]
 
 
 # ---------------- 채점 (아래는 고치지 않아도 됩니다) ----------------
