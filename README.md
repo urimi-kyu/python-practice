@@ -28,6 +28,10 @@ set06/            ← 6세트 (2문제, 하루치) — 완전탐색 기초
   problems.md
   solution06.py
   test_set06.py
+set07/            ← 7세트 (2문제, 하루치) — 2차원 리스트 기초
+  problems.md
+  solution07.py
+  test_set07.py
 answers/          ← 모범 답안 (다 풀고 나서 확인하세요)
   answer01.py
   answer02.py
@@ -35,6 +39,7 @@ answers/          ← 모범 답안 (다 풀고 나서 확인하세요)
   answer04.py
   answer05.py
   answer06.py
+  answer07.py
 .github/workflows/python-test.yml  ← 자동 채점 설정
 .gitignore        ← 올리지 않을 파일 목록
 ```
