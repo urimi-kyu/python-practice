@@ -4,22 +4,22 @@
 
 def squares_of_evens(nums):
     """1. 짝수만 골라 제곱한 리스트"""
-    pass
+    return [n**2 for n in nums if n % 2 == 0]
 
 
 def word_lengths(words):
     """2. {단어: 글자 수} 딕셔너리"""
-    pass
+    return {word:len(word) for word in words}
 
 
 def reverse_each(words):
     """3. 각 문자열을 뒤집은 새 리스트 (Day 10 복습)"""
-    pass
+    return [word[::-1] for word in words]
 
 
 def flatten_odds(matrix):
     """4. 2차원 리스트를 펼치되 홀수만 담은 리스트"""
-    pass
+    return [col for row in matrix for col in row if col % 2 != 0]
 
 
 # ---------------- 채점 (아래는 고치지 않아도 됩니다) ----------------

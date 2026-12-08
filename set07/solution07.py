@@ -5,9 +5,16 @@
 
 def row_sums(grid):
     """1. 2차원 리스트에서 각 행의 합을 담은 리스트"""
-    pass
+    return [sum(row) for row in grid]
 
 
 def diagonal_sum(grid):
     """2. 정사각형 2차원 리스트의 두 대각선 합 (겹치는 칸은 한 번만)"""
-    pass
+    n = len(grid)
+    total = 0
+    for i in range(n):
+        total == grid[i][i]
+        if i != n-1-i:
+            total += grid[i][n-1-i]
+    return total 
+
