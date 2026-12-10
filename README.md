@@ -40,6 +40,10 @@ set09/            ← 9세트 (2문제, 하루치) — 문자열 (팰린드롬, 
   problems.md
   solution09.py
   test_set09.py
+set10/            ← 10세트 (2문제, 하루치) — 리스트 (중복 제거, 돌리기)
+  problems.md
+  solution10.py
+  test_set10.py
 answers/          ← 모범 답안 (다 풀고 나서 확인하세요)
   answer01.py
   answer02.py
@@ -50,6 +54,7 @@ answers/          ← 모범 답안 (다 풀고 나서 확인하세요)
   answer07.py
   answer08.py
   answer09.py
+  answer10.py
 .github/workflows/python-test.yml  ← 자동 채점 설정
 .gitignore        ← 올리지 않을 파일 목록
 ```
