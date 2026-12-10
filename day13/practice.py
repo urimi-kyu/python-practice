@@ -4,22 +4,27 @@
 
 def sort_desc(nums):
     """1. 큰 수부터 정렬한 새 리스트"""
-    pass
+    return sorted(nums,reverse= True)
 
 
 def sort_by_length(words):
     """2. 글자 수가 짧은 순 (같으면 원래 순서 유지)"""
-    pass
+    return sorted(words,key = len)
 
 
 def rank_names(students):
     """3. 점수 높은 순, 같으면 이름 순으로 이름만 리스트로 (Day 12 복습)"""
-    pass
+    students_sorted = sorted(students,key = lambda s:(-s["score"],s["name"]))
+    return [student["name"] for student in students_sorted]
 
 
 def top_words(text, n):
     """4. 많이 나온 단어 순(같으면 사전순) n개"""
-    pass
+    ex = text.split()
+    ex_dict = {}
+    for word in ex:
+        ex_dict[word] = ex_dict.get("word",0) + 1
+    return sorted(ex_dict,key = lambda w: (-ex_dict[w],w))[:n]
 
 
 # ---------------- 채점 (아래는 고치지 않아도 됩니다) ----------------

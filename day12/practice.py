@@ -4,22 +4,33 @@
 
 def total_score(students):
     """1. 점수(score)의 합"""
-    pass
+    return sum(s["score"] for s in students)
 
 
 def passed_names(students, cut):
     """2. 점수가 cut 이상인 학생의 이름 리스트 (Day 11 복습)"""
-    pass
+    return [s["name"] for s in students if s["score"] >= cut]
 
 
 def group_by_city(people):
     """3. {도시: [이름, ...]} 딕셔너리"""
-    pass
+    answer = {}
+    for person in people:
+        if person["city"] not in answer:
+            answer[person["city"]] = []
+        answer[person["city"]].append(person["name"])
+    return answer
 
 
 def deep_get(data, keys, default=None):
     """4. 중첩 딕셔너리에서 keys를 차례로 따라간 값 (없으면 default)"""
-    pass
+    current = data
+    for key in keys:
+        if isinstance(current,dict) and key in current:
+            current = current[key]
+        else:
+            return default
+    return current
 
 
 # ---------------- 채점 (아래는 고치지 않아도 됩니다) ----------------
