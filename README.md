@@ -44,6 +44,10 @@ set10/            ← 10세트 (2문제, 하루치) — 리스트 (중복 제거
   problems.md
   solution10.py
   test_set10.py
+set11/            ← 11세트 (2문제, 하루치) — 딕셔너리 (단어 개수, 혼자인 글자)
+  problems.md
+  solution11.py
+  test_set11.py
 answers/          ← 모범 답안 (다 풀고 나서 확인하세요)
   answer01.py
   answer02.py
@@ -55,6 +59,7 @@ answers/          ← 모범 답안 (다 풀고 나서 확인하세요)
   answer08.py
   answer09.py
   answer10.py
+  answer11.py
 .github/workflows/python-test.yml  ← 자동 채점 설정
 .gitignore        ← 올리지 않을 파일 목록
 ```
