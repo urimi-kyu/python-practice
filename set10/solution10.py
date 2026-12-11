@@ -5,9 +5,14 @@
 
 def remove_duplicates(nums):
     """1. 처음 나온 순서를 유지하면서 중복을 없앤 새 리스트 (예: [1, 2, 2, 3, 1] -> [1, 2, 3])"""
-    pass
-
+    result = []
+    for i in nums:
+        if i not in result:
+            result.append(i)
+    return result
 
 def rotate_left(nums, k):
-    """2. 리스트를 왼쪽으로 k칸 돌린 새 리스트 (예: [1, 2, 3, 4, 5], 2 -> [3, 4, 5, 1, 2])"""
-    pass
+    if not nums:              # 빈 리스트는 먼저 처리
+        return []
+    k = k % len(nums)         # 줄인 값을 k에 다시 담아서 사용
+    return nums[k:] + nums[:k]

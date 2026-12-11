@@ -4,22 +4,49 @@
 
 def split_even_odd(nums):
     """1. (짝수 리스트, 홀수 리스트) 튜플 (Day 08·11 복습)"""
-    pass
+    even = []
+    odd = []
+    for i in nums:
+        if i % 2 == 0:
+            even.append(i)
+        else:
+            odd.append(i)
+    return even,odd
 
 
 def top_scores(scores, n=3):
     """2. 큰 순서로 n개 (기본 3개)"""
-    pass
+    score_sort = sorted(scores,reverse=True)
+    if len(score_sort) > n:
+        return [score_sort[i] for i in range(n)]
+    else:
+        return score_sort
 
 
 def group_by_initial(words):
     """3. 첫 글자별로 묶기, 각 리스트는 사전순 (Day 12·13 복습)"""
-    pass
+    answer = {}
+    for word in words:
+        if word[0] not in answer:
+            answer[word[0]] = [word]
+        else:
+            answer[word[0]].append(word)
+    return answer
 
 
 def popular_tags(items, min_count=2):
     """4. min_count개 이상의 상품에 붙은 태그, 많은 순(같으면 사전순)"""
-    pass
+    ex = {}
+    Q={}
+    for item in items:
+        A = set(item["tags"])
+        for  k in A:
+                ex[k] = ex.get(k,0) + 1
+    for tag in ex:
+        if ex[tag] >= min_count:
+            Q[tag] = ex[tag]
+    answer = sorted(Q,key = lambda X: (-Q[X],X))
+    return answer
 
 
 # ---------------- 채점 (아래는 고치지 않아도 됩니다) ----------------
