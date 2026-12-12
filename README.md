@@ -48,6 +48,10 @@ set11/            ← 11세트 (2문제, 하루치) — 딕셔너리 (단어 개
   problems.md
   solution11.py
   test_set11.py
+set12/            ← 12세트 (2문제, 하루치) — 정렬과 key (0에 가까운 수, 성적순)
+  problems.md
+  solution12.py
+  test_set12.py
 answers/          ← 모범 답안 (다 풀고 나서 확인하세요)
   answer01.py
   answer02.py
@@ -60,6 +64,7 @@ answers/          ← 모범 답안 (다 풀고 나서 확인하세요)
   answer09.py
   answer10.py
   answer11.py
+  answer12.py
 .github/workflows/python-test.yml  ← 자동 채점 설정
 .gitignore        ← 올리지 않을 파일 목록
 ```
