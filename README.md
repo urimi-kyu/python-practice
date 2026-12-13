@@ -52,6 +52,10 @@ set12/            ← 12세트 (2문제, 하루치) — 정렬과 key (0에 가�
   problems.md
   solution12.py
   test_set12.py
+set13/            ← 13세트 (2문제, 하루치) — 스택, 큐 (짝꿍 지우기, 줄 서기 명령)
+  problems.md
+  solution13.py
+  test_set13.py
 answers/          ← 모범 답안 (다 풀고 나서 확인하세요)
   answer01.py
   answer02.py
@@ -65,6 +69,7 @@ answers/          ← 모범 답안 (다 풀고 나서 확인하세요)
   answer10.py
   answer11.py
   answer12.py
+  answer13.py
 .github/workflows/python-test.yml  ← 자동 채점 설정
 .gitignore        ← 올리지 않을 파일 목록
 ```
