@@ -5,9 +5,20 @@
 
 def closest_to_zero(nums):
     """1. 0에 가장 가까운 수, 거리가 같으면 더 큰 수 (예: [-2, 2] -> 2)"""
-    pass
+    best = nums[0]
+    for x in nums:
+        if abs(x) < abs(best):
+            best = x
+        elif abs(x) == abs(best) and x > best:
+            best = x
+    return best
 
 
 def rank_students(students):
     """2. 점수 높은 순, 같으면 이름 사전순으로 이름만 나열 (예: [("kim", 90), ("lee", 85), ("park", 90)] -> ["kim", "park", "lee"])"""
-    pass
+    answer = []
+    students = sorted(students, key = lambda X:(-X[1],X[0]))
+    for name,score in students:
+        answer.append(name)
+    return answer
+        
