@@ -56,6 +56,10 @@ set13/            ← 13세트 (2문제, 하루치) — 스택, 큐 (짝꿍 지�
   problems.md
   solution13.py
   test_set13.py
+set14/            ← 14세트 (2문제, 하루치) — 완전탐색 (약수 구하기, 세 수 고르기)
+  problems.md
+  solution14.py
+  test_set14.py
 answers/          ← 모범 답안 (다 풀고 나서 확인하세요)
   answer01.py
   answer02.py
@@ -70,6 +74,7 @@ answers/          ← 모범 답안 (다 풀고 나서 확인하세요)
   answer11.py
   answer12.py
   answer13.py
+  answer14.py
 .github/workflows/python-test.yml  ← 자동 채점 설정
 .gitignore        ← 올리지 않을 파일 목록
 ```
