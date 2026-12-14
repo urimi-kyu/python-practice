@@ -15,22 +15,49 @@ def validate_age(text):
 
 def safe_int(text, default=0):
     """1. 정수로 바꾸되 실패하면 default"""
-    pass
+    try:
+        answer = int(text)
+    except:
+        answer = default
+    return answer
 
 
 def safe_divide(a, b):
     """2. a / b, 계산할 수 없으면 None"""
-    pass
+    try:
+        answer = a/b
+    except:
+        return None
+    else:
+        return answer
 
 
 def age_message(text):
     """3. validate_age 를 불러 '20살' 또는 '오류: 메시지' 돌려주기"""
-    pass
+    try:
+        age = validate_age(text)
+    except ValueError as e:
+        return f"오류: {e}"
+    else:
+        return f"{age}살"
+
 
 
 def sum_valid(nested):
     """4. 중첩 리스트에서 숫자(또는 숫자 문자열)만 더하기 (Day 15 복습)"""
-    pass
+    total = 0
+    for x in nested:
+        if isinstance(x,list):
+            total += sum_valid(x)
+        elif isinstance(x,(int,float)):
+            total += x
+        else:
+            try:
+                total += int(x)
+            except:
+                pass
+    return total
+
 
 
 # ---------------- 채점 (아래는 고치지 않아도 됩니다) ----------------

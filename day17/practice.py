@@ -6,22 +6,41 @@ import tempfile
 
 def count_lines(path):
     """1. 파일의 줄 수 (빈 줄 포함)"""
-    pass
-
+    with open(path,"r",encoding = "utf-8") as f:
+        k = len(f.readlines())
+    return k
 
 def append_lines(path, lines):
     """2. 파일 끝에 한 줄씩 덧붙이고, 파일 전체 줄 수 돌려주기"""
-    pass
+    with open(path,"a",encoding="utf-8") as f:
+        for line in lines:
+            f.write(line + "\n")
+    return count_lines(path)
 
 
 def word_frequency(path):
     """3. 파일 속 단어 빈도 딕셔너리 (소문자로 통일)"""
-    pass
+    result = {}
+    with open(path,"r",encoding="utf-8") as f:
+        k = f.read().lower().split()
+    for word in k:
+        result[word] = result.get(word,0) +1
+    return result
 
 
 def sum_numbers_file(path):
     """4. 한 줄에 숫자 하나씩인 파일의 합. 잘못된 줄은 건너뛰고, 파일이 없으면 None (Day 16 복습)"""
-    pass
+    total = 0
+    try:
+        with open(path,"r",encoding="utf-8") as f:
+            for line in f:
+                try:
+                    total += int(line)
+                except:
+                    pass
+    except:
+        return None     
+    return total  
 
 
 # ---------------- 채점 (아래는 고치지 않아도 됩니다) ----------------

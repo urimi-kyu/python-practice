@@ -4,22 +4,41 @@
 
 def factorial(n):
     """1. n! (0! = 1)"""
-    pass
+    if n <= 1:
+        return 1
+    else:
+        return n * factorial(n-1)
 
 
 def sum_digits(n):
     """2. 각 자리 숫자의 합 (재귀로)"""
-    pass
+    if n == 0:
+        return 0
+    else:
+        return (n % 10) + sum_digits(n//10) 
 
 
 def flatten(nested):
     """3. 중첩 리스트를 한 겹으로 펴기 (Day 12 복습)"""
-    pass
+    result = []
+    for x in nested:
+        if isinstance(x,list):
+            result.extend(flatten(x))
+        else:
+            result.append(x)
+    return result
 
 
 def fib(n, memo=None):
     """4. n번째 피보나치 수, memo 로 기억하기 (Day 08·09 복습)"""
-    pass
+    if memo is None:
+        memo = {}
+    if n <2:
+        return n
+    if n in memo:
+        return memo[n]
+    memo[n] = fib(n-1,memo) + fib(n-2,memo)
+    return memo[n]
 
 
 # ---------------- 채점 (아래는 고치지 않아도 됩니다) ----------------
