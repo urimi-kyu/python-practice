@@ -3,26 +3,36 @@
 # 필요한 import (math, datetime, os, json 등)는 아래에 직접 추가하세요.
 import os
 import tempfile
-
+from math import pi
+from datetime import date
+import json 
 
 def circle_area(r):
     """1. 반지름 r 인 원의 넓이 (소수 둘째 자리까지 반올림)"""
-    pass
+    return round(pi * (r ** 2) ,2)
 
 
 def days_until(today, target):
     """2. "YYYY-MM-DD" 두 날짜 사이의 일 수 (target - today)"""
-    pass
+    d_today = date.fromisoformat(today)
+    d_target = date.fromisoformat(target)
+    return (d_target - d_today).days
 
 
 def file_extension(filename):
     """3. 파일 이름의 확장자 (점 없이, 소문자. 없으면 "")"""
-    pass
+    return os.path.splitext(filename)[1][1:].lower()
 
 
 def best_student(path):
-    """4. JSON 파일 {이름: 점수} 에서 최고 점수 학생 이름. 비었거나 파일이 없으면 None (Day 17 복습)"""
-    pass
+    try:
+        with open(path, encoding="utf-8") as f:
+            data = json.load(f)
+    except FileNotFoundError:
+        return None
+    if not data:
+        return None
+    return max(data, key=data.get)
 
 
 # ---------------- 채점 (아래는 고치지 않아도 됩니다) ----------------
