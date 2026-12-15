@@ -60,6 +60,10 @@ set14/            ← 14세트 (2문제, 하루치) — 완전탐색 (약수 구
   problems.md
   solution14.py
   test_set14.py
+set15/            ← 15세트 (2문제, 하루치) — 2차원 리스트 (표에서 세기, 행과 열 바꾸기)
+  problems.md
+  solution15.py
+  test_set15.py
 answers/          ← 모범 답안 (다 풀고 나서 확인하세요)
   answer01.py
   answer02.py
@@ -75,6 +79,7 @@ answers/          ← 모범 답안 (다 풀고 나서 확인하세요)
   answer12.py
   answer13.py
   answer14.py
+  answer15.py
 .github/workflows/python-test.yml  ← 자동 채점 설정
 .gitignore        ← 올리지 않을 파일 목록
 ```
