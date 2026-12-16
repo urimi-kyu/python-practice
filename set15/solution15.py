@@ -5,9 +5,22 @@
 
 def count_value(grid, x):
     """1. 2차원 리스트에서 값이 x인 칸의 개수 (예: [[1, 2, 3], [4, 2, 6]], 2 -> 2)"""
-    pass
+    answer = 0
+    for i in range(len(grid)):
+        for j in grid[i]:
+            if x == j:
+                answer += 1
+    return answer
 
 
 def transpose(grid):
     """2. 행과 열을 바꾼 2차원 리스트 (예: [[1, 2, 3], [4, 5, 6]] -> [[1, 4], [2, 5], [3, 6]])"""
-    pass
+    row = len(grid)
+    col = len(grid[0])
+    answer = []
+    for i in range(col):
+        result = []
+        for j in range(row):
+                result.append(grid[j][i])
+        answer.append(result)
+    return answer

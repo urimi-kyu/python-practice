@@ -4,23 +4,24 @@
 
 def square_all(nums):
     """1. 각 값을 제곱한 새 리스트 (map + lambda)"""
-    pass
-
+    if nums: return list(map(lambda X : X ** 2,nums))
+    else:
+        return []
 
 def keep_long(words, n):
     """2. 길이가 n 이상인 단어만 남긴 리스트 (filter + lambda)"""
-    pass
+    return list(filter(lambda X : len(X) >= n,words))
 
 
 def make_scoreboard(names, scores):
     """3. {이름: 점수} 딕셔너리 (길이가 다르면 짧은 쪽에 맞춤)"""
-    pass
+    return dict(zip(names,scores))
 
 
 def rank_names(names, scores):
     """4. 점수 높은 순(같으면 이름 가나다순)으로 이름만 담은 리스트"""
-    pass
-
+    ex_dict = dict(zip(names,scores))
+    return sorted(ex_dict,key = lambda X: (-ex_dict.get(X) , X))
 
 # ---------------- 채점 (아래는 고치지 않아도 됩니다) ----------------
 CASES = [
