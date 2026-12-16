@@ -64,6 +64,10 @@ set15/            ← 15세트 (2문제, 하루치) — 2차원 리스트 (표�
   problems.md
   solution15.py
   test_set15.py
+set16/            ← 16세트 (2문제, 하루치) — 구현, 시뮬레이션 (거스름돈, OX 퀴즈 점수)
+  problems.md
+  solution16.py
+  test_set16.py
 answers/          ← 모범 답안 (다 풀고 나서 확인하세요)
   answer01.py
   answer02.py
@@ -80,6 +84,7 @@ answers/          ← 모범 답안 (다 풀고 나서 확인하세요)
   answer13.py
   answer14.py
   answer15.py
+  answer16.py
 .github/workflows/python-test.yml  ← 자동 채점 설정
 .gitignore        ← 올리지 않을 파일 목록
 ```
