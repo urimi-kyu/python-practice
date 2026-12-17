@@ -68,6 +68,10 @@ set16/            ← 16세트 (2문제, 하루치) — 구현, 시뮬레이션 
   problems.md
   solution16.py
   test_set16.py
+set17/            ← 17세트 (2문제, 하루치) — 문자열 (단어 첫 글자 대문자, 글자 밀기 암호)
+  problems.md
+  solution17.py
+  test_set17.py
 answers/          ← 모범 답안 (다 풀고 나서 확인하세요)
   answer01.py
   answer02.py
@@ -85,6 +89,7 @@ answers/          ← 모범 답안 (다 풀고 나서 확인하세요)
   answer14.py
   answer15.py
   answer16.py
+  answer17.py
 .github/workflows/python-test.yml  ← 자동 채점 설정
 .gitignore        ← 올리지 않을 파일 목록
 ```
