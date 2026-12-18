@@ -72,6 +72,10 @@ set17/            ← 17세트 (2문제, 하루치) — 문자열 (단어 첫 �
   problems.md
   solution17.py
   test_set17.py
+set18/            ← 18세트 (2문제, 하루치) — 리스트 (평균보다 큰 수, 계속 커지는 구간)
+  problems.md
+  solution18.py
+  test_set18.py
 answers/          ← 모범 답안 (다 풀고 나서 확인하세요)
   answer01.py
   answer02.py
@@ -90,6 +94,7 @@ answers/          ← 모범 답안 (다 풀고 나서 확인하세요)
   answer15.py
   answer16.py
   answer17.py
+  answer18.py
 .github/workflows/python-test.yml  ← 자동 채점 설정
 .gitignore        ← 올리지 않을 파일 목록
 ```
