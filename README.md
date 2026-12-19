@@ -76,6 +76,10 @@ set18/            ← 18세트 (2문제, 하루치) — 리스트 (평균보다 
   problems.md
   solution18.py
   test_set18.py
+set19/            ← 19세트 (2문제, 하루치) — 딕셔너리 (글자 구성 비교, 이름별 합치기)
+  problems.md
+  solution19.py
+  test_set19.py
 answers/          ← 모범 답안 (다 풀고 나서 확인하세요)
   answer01.py
   answer02.py
@@ -95,6 +99,7 @@ answers/          ← 모범 답안 (다 풀고 나서 확인하세요)
   answer16.py
   answer17.py
   answer18.py
+  answer19.py
 .github/workflows/python-test.yml  ← 자동 채점 설정
 .gitignore        ← 올리지 않을 파일 목록
 ```
