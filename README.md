@@ -80,6 +80,10 @@ set19/            ← 19세트 (2문제, 하루치) — 딕셔너리 (글자 구
   problems.md
   solution19.py
   test_set19.py
+set20/            ← 20세트 (2문제, 하루치) — 문자열 (단어마다 뒤집기, 가장 긴 단어 찾기)
+  problems.md
+  solution20.py
+  test_set20.py
 answers/          ← 모범 답안 (다 풀고 나서 확인하세요)
   answer01.py
   answer02.py
@@ -100,6 +104,7 @@ answers/          ← 모범 답안 (다 풀고 나서 확인하세요)
   answer17.py
   answer18.py
   answer19.py
+  answer20.py
 .github/workflows/python-test.yml  ← 자동 채점 설정
 .gitignore        ← 올리지 않을 파일 목록
 ```
