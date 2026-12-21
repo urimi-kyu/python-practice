@@ -84,6 +84,10 @@ set20/            ← 20세트 (2문제, 하루치) — 문자열 (단어마다 
   problems.md
   solution20.py
   test_set20.py
+set21/            ← 21세트 (2문제, 하루치) — 입출력·정렬 (한 줄 입력 정렬, 나이순 이름)
+  problems.md
+  solution21.py
+  test_set21.py
 answers/          ← 모범 답안 (다 풀고 나서 확인하세요)
   answer01.py
   answer02.py
@@ -105,6 +109,7 @@ answers/          ← 모범 답안 (다 풀고 나서 확인하세요)
   answer18.py
   answer19.py
   answer20.py
+  answer21.py
 .github/workflows/python-test.yml  ← 자동 채점 설정
 .gitignore        ← 올리지 않을 파일 목록
 ```
