@@ -88,6 +88,10 @@ set21/            ← 21세트 (2문제, 하루치) — 입출력·정렬 (한 �
   problems.md
   solution21.py
   test_set21.py
+set22/            ← 22세트 (2문제, 하루치) — 문자열·정렬 (숫자 글자 더하기, 확장자별 파일 정렬)
+  problems.md
+  solution22.py
+  test_set22.py
 answers/          ← 모범 답안 (다 풀고 나서 확인하세요)
   answer01.py
   answer02.py
@@ -110,6 +114,7 @@ answers/          ← 모범 답안 (다 풀고 나서 확인하세요)
   answer19.py
   answer20.py
   answer21.py
+  answer22.py
 .github/workflows/python-test.yml  ← 자동 채점 설정
 .gitignore        ← 올리지 않을 파일 목록
 ```
