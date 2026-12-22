@@ -4,22 +4,35 @@
 
 def number_lines(lines):
     """1. 각 줄 앞에 '1. ', '2. ' … 번호를 붙인 새 리스트 (enumerate)"""
-    pass
+    answer = []
+    if lines:
+        for i,line in enumerate(lines,start=1):
+            answer.append(f"{i}. {line}")
+        return answer
+    else:
+        return []
 
 
 def find_indexes(nums, target):
     """2. 값이 target 인 곳의 인덱스를 작은 순서로 담은 리스트"""
-    pass
+    k = [i for i,num in enumerate(nums) if num == target]
+    return sorted(k)
 
 
 def check_numbers(nums):
     """3. (전부 양수인가, 짝수가 하나라도 있는가) 튜플 (all / any)"""
-    pass
+    A = all(x>0 for x in nums)
+    B = any(x % 2 == 0 for x in nums)
+    return A,B
 
 
 def top_student(names, scores):
     """4. 점수가 가장 높은 사람의 이름 (동점이면 먼저 나온 사람, 비면 None)"""
-    pass
+    if names and scores:
+        return max(zip(names,scores),key= lambda X: X[1])[0]
+    else:
+        return None
+    
 
 # ---------------- 채점 (아래는 고치지 않아도 됩니다) ----------------
 CASES = [

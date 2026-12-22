@@ -4,27 +4,71 @@
 
 class Clicker:
     """1. 클릭 카운터: Clicker(start=0), click(n=1), reset(), 속성 value"""
-    pass
+    def __init__(self,start = 0):
+            self.start = start
+            self.value = start
 
+    def click(self, n=1):
+            self.value += n
+
+    def reset(self):
+            self.value = self.start
 
 class Rectangle:
     """2. 직사각형: Rectangle(width, height), area(), perimeter(), is_square()"""
-    pass
+    def __init__(self,width,height):
+        self.width = width
+        self.height = height
+    def area(self):
+        return self.width * self.height
+    def perimeter(self):
+        return 2 * (self.width + self.height)
+    def is_square(self):
+        if self.width == self.height:
+            return True
+        else:
+            return False
+        
 
 
 class BankAccount:
     """3. 통장: BankAccount(balance=0), deposit(amount), withdraw(amount), 속성 balance"""
-    pass
+    def __init__(self,balance = 0):
+        self.balance = balance
+    def deposit(self,amount):
+        if amount > 0:
+            self.balance += amount
+            return True
+        else:
+            return False
+    def withdraw(self, amount):
+        if 0< amount <= self.balance:
+            self.balance -= amount
+            return True
+        else:
+            return False
 
 
 class Student:
     """4. 학생: Student(name, score), describe() → '이름: 점수점'"""
-    pass
+    def __init__(self,name,score):
+        self.name = name
+        self.score = score
+    def describe(self):
+        return f"{self.name}: {self.score}점"
 
 
 def best_students(lines):
     """4. '이름,점수' 줄들에서 Student 를 만들어 점수 높은 순 describe() 리스트로 (잘못된 줄은 건너뜀)"""
-    pass
+    answer = []
+    for line in lines:
+        try:
+            name,score = line.split(",")
+            answer.append(Student(name,int(score)))
+        except:
+            continue
+    answer = sorted(answer,key = lambda X: -X.score)
+    return [s.describe() for s in answer]
 
 
 # ---------------- 채점 (아래는 고치지 않아도 됩니다) ----------------

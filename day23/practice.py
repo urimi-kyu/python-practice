@@ -4,27 +4,46 @@
 
 class Animal:
     """1. 동물: Animal(name), speak() → '...', intro() → '이름: 소리'"""
-    pass
+    def __init__(self,name):
+        self.name = name
+    def speak(self):
+        return "..."
+    def intro(self):
+        return f"{self.name}: {self.speak()}"
 
 
-class Dog:
+class Dog(Animal):
     """1. Animal 을 물려받고 speak() → '멍멍' (class Dog(Animal): 로 바꿔서 쓰세요)"""
-    pass
+    def __init__(self, name):
+        super().__init__(name)
+    def speak(self):
+        return "멍멍"
 
 
-class Cat:
+class Cat(Animal):
     """1. Animal 을 물려받고 speak() → '야옹' (class Cat(Animal): 로 바꿔서 쓰세요)"""
-    pass
+    def __init__(self, name):
+        super().__init__(name)
+    def speak(self):
+        return "야옹"
 
 
 class Employee:
     """2. 직원: Employee(name, salary), pay() → salary"""
-    pass
+    def __init__(self,name,salary):
+        self.name = name
+        self.salary = salary
+    def pay(self):
+        return self.salary
 
 
-class Manager:
+class Manager(Employee):
     """2. Employee 를 물려받는 매니저: Manager(name, salary, bonus), pay() → 월급 + 보너스"""
-    pass
+    def __init__(self, name, salary,bonus):
+        super().__init__(name, salary)
+        self.bonus = bonus
+    def pay(self):
+        return super().pay() + self.bonus
 
 
 # 3번에서 부모로 쓰는 클래스예요. (완성되어 있으니 고치지 마세요)
@@ -45,14 +64,30 @@ class Account:
         return True
 
 
-class LimitedAccount:
+class LimitedAccount(Account):
     """3. Account 를 물려받는 한도 통장: LimitedAccount(balance, limit), withdraw 에서 limit 초과면 False"""
-    pass
+    def __init__(self, balance=0, limit = 0):
+        super().__init__(balance)
+        self.limit = limit
+
+    def withdraw(self,amount):
+        if amount > self.limit:
+            return False
+        else:
+            return super().withdraw(amount)
 
 
 def payroll(staff):
     """4. Employee/Manager 리스트를 지급액 큰 순으로 '이름: 금액원' (매니저는 '이름(매니저): 금액원') 리스트로"""
-    pass
+    answer = sorted(staff,key = lambda X: -X.pay())
+    k = []
+    for person in answer:
+        if isinstance(person,Manager):
+            k.append(f"{person.name}(매니저): {person.pay()}원")
+        else:
+            k.append(f"{person.name}: {person.pay()}원")
+    return k
+
 
 
 # ---------------- 채점 (아래는 고치지 않아도 됩니다) ----------------

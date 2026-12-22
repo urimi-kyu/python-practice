@@ -5,9 +5,21 @@
 
 def is_anagram(a, b):
     """1. 글자의 종류와 개수가 같은지 (예: "listen", "silent" -> True)"""
-    pass
+    def sort_word(word):
+        sorted_list = sorted(word)
+        return sorted_list
+    if sort_word(a) == sort_word(b):
+        return True
+    else:
+        return False
 
 
 def total_by_name(records):
     """2. (이름, 금액) 리스트에서 이름별 금액 합 딕셔너리 (예: [("kim", 100), ("kim", 30)] -> {"kim": 130})"""
-    pass
+    answer = {}
+    for name,money in records:
+        if name in answer:
+            answer[name] += money
+        else:
+            answer[name] = money
+    return answer

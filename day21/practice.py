@@ -6,17 +6,26 @@ import tempfile
 
 def power(base, exp):
     """1. base 의 exp 제곱을 재귀로 계산 (** 연산자 금지)"""
-    pass
+    if exp == 0:
+        return 1
+    else:
+        return base * power(base,exp-1)
 
 
 def parse_scores(text):
     """2. 공백으로 나눈 조각 중 정수로 바꿀 수 있는 것만 정수 리스트로"""
-    pass
+    answer = []
+    for word in text.split():
+        try:
+            answer.append(int(word))
+        except:
+            pass
+    return answer
 
 
 def top_words(path, n):
     """3. 파일에서 많이 나온 단어 n개를 (단어, 횟수) 리스트로 (동률이면 단어순, 파일 없으면 [])"""
-    pass
+    
 
 
 def rank_students(path):
