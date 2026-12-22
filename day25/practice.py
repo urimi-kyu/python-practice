@@ -4,22 +4,30 @@
 
 def countdown(n):
     """1. n 부터 1 까지 하나씩 yield 하는 제너레이터 (n 이 0 이하면 아무것도 내보내지 않음)"""
-    pass
+    for i in range(n,0,-1):
+        yield i
 
 
 def fibonacci(n):
     """2. 피보나치 수열(0, 1, 1, 2, ...)의 처음 n 개를 하나씩 yield 하는 제너레이터"""
-    pass
+    a= 0
+    b = 1
+    for _ in range(n):
+        yield a
+        a,b = b,(a+b)
 
 
 def chunks(items, size):
     """3. 리스트 items 를 size 개씩 잘라 리스트 조각을 차례로 yield 하는 제너레이터"""
-    pass
+    for i in range(0,len(items),size):
+        yield items[i:i+size]
 
 
 def long_words_upper(words, n):
     """4. 길이가 n 이상인 단어를 대문자로 바꾼 리스트와 그 글자 수 합계를 (리스트, 합계) 로 (Day 11 복습)"""
-    pass
+    upper = [w.upper() for w in words if len(w) >= n]
+    B = sum(len(w) for w in upper)
+    return upper,B
 
 
 # ---------------- 채점 (아래는 고치지 않아도 됩니다) ----------------

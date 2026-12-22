@@ -5,9 +5,15 @@
 
 def sort_desc(line):
     """1. 공백으로 구분된 정수 문자열을 큰 수부터 정렬 (예: "3 10 2" -> "10 3 2")"""
-    pass
+    ex = sorted(list(map(int,line.split())),reverse= True)
+    result = []
+    for i in ex:
+        result.append(str(i))
+    return " ".join(result)
 
 
 def youngest_first(lines):
     """2. "이름 나이" 줄들을 나이 어린 순으로 이름만 나열, 동률이면 입력 순서 (예: ["kim 20", "lee 18"] -> ["lee", "kim"])"""
-    pass
+    ordered = sorted(lines,key = lambda line: int(line.split()[1]))
+    return [line.split()[0] for line in ordered]
+        
