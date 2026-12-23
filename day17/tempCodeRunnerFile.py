@@ -1,2 +1,0 @@
-
-        with open(path,"r"
