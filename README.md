@@ -92,6 +92,10 @@ set22/            ← 22세트 (2문제, 하루치) — 문자열·정렬 (숫�
   problems.md
   solution22.py
   test_set22.py
+set23/            ← 23세트 (2문제, 하루치) — 정렬·문자열 (단어 정렬, 애너그램 묶기)
+  problems.md
+  solution23.py
+  test_set23.py
 answers/          ← 모범 답안 (다 풀고 나서 확인하세요)
   answer01.py
   answer02.py
@@ -115,6 +119,7 @@ answers/          ← 모범 답안 (다 풀고 나서 확인하세요)
   answer20.py
   answer21.py
   answer22.py
+  answer23.py
 .github/workflows/python-test.yml  ← 자동 채점 설정
 .gitignore        ← 올리지 않을 파일 목록
 ```
