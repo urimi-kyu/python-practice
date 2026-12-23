@@ -1,2 +1,0 @@
-
-        elif ch in 'ABCDEFGHIJKLMNOPQRSVUTWXYZ':
