@@ -5,22 +5,41 @@ from collections import Counter  # 4번에서 쓸 수 있어요
 
 def read_ints(line):
     """1. 공백으로 구분된 정수들이 든 한 줄 문자열을 정수 리스트로 (끝의 \\n, 여러 공백 처리)"""
-    pass
+    return list(map(int,line.split()))
 
 
 def sort_points(points):
     """2. (x, y) 리스트를 y 오름차순, y가 같으면 x 내림차순으로 정렬해 돌려주기"""
-    pass
+    return sorted(points,key = lambda X: (X[1],-X[0]))
 
 
 def shift_letters(s, k):
     """3. 알파벳만 k칸 뒤로 밀기 (대소문자 유지, z 다음은 a, 다른 글자는 그대로, k는 음수·26 초과 가능)"""
-    pass
+    result = []
+    for ch in s:
+        if ch in 'abcdefghijklmnopqrsvutwxyz':
+            result.append(chr((ord(ch)-ord('a') + k) % 26 + ord('a')))
+        elif ch in 'ABCDEFGHIJKLMNOPQRSVUTWXYZ':
+            result.append(chr((ord(ch)-ord('A') + k) % 26 + ord('A')))
+        else:
+            result.append(ch)
+    return "".join(result)
+            
 
 
 def most_frequent_letter(s):
     """4. 대소문자 구분 없이 가장 많이 나온 알파벳을 소문자로 (같으면 사전순 앞, 없으면 "") (Day 08 복습)"""
-    pass
+    s = s.lower()
+    result = ""
+    for ch in s:
+        if ch.isalpha():
+            result += ch
+    cnt = Counter(result)
+    if cnt:
+        return min(cnt,key = lambda X: (-cnt[X],X))
+    else:
+        return ""
+
 
 
 # ---------------- 채점 (아래는 고치지 않아도 됩니다) ----------------

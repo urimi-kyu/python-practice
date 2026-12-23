@@ -5,9 +5,16 @@
 
 def digit_sum(s):
     """1. 문자열 속 숫자 글자 하나하나를 모두 더하기 (예: "a1b2c3" -> 6, "12" -> 3)"""
-    pass
+    answer = 0
+    for ch in s:
+        try:
+            answer += int(ch)
+        except:
+            pass
+    return answer
 
 
 def sort_files(files):
     """2. "이름.확장자" 파일들을 확장자 사전순, 같으면 이름 사전순으로 정렬 (예: ["b.txt", "a.py"] -> ["a.py", "b.txt"])"""
-    pass
+    return sorted(files,key = lambda X: (X.split(".")[1],X.split(".")[0]))
+
