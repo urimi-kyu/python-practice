@@ -100,6 +100,10 @@ set24/            ← 24세트 (2문제, 하루치) — 정렬·문자열 (좌�
   problems.md
   solution24.py
   test_set24.py
+set25/            ← 25세트 (2문제, 하루치) — 정렬·문자열 (영단어 외우기 순서, 팰린드롬 만들기)
+  problems.md
+  solution25.py
+  test_set25.py
 answers/          ← 모범 답안 (다 풀고 나서 확인하세요)
   answer01.py
   answer02.py
@@ -125,6 +129,7 @@ answers/          ← 모범 답안 (다 풀고 나서 확인하세요)
   answer22.py
   answer23.py
   answer24.py
+  answer25.py
 .github/workflows/python-test.yml  ← 자동 채점 설정
 .gitignore        ← 올리지 않을 파일 목록
 ```
