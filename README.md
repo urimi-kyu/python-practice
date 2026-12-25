@@ -159,6 +159,7 @@ cote/
 | [01](cote/day01/README.md) | 빠른 입력, 정렬 key, 문자열 다루기 |
 | [02](cote/day02/README.md) | 슬라이싱, 문자열 메서드, 안정 정렬 |
 | [03](cote/day03/README.md) | 여러 줄 입력 파싱, 출력 모으기, 정렬 후 원래 위치 |
+| [04](cote/day04/README.md) | ord/chr, 알파벳 개수 세기, 뒤집어서 비교하기 |
 
 ---
 
