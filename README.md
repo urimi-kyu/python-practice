@@ -104,6 +104,10 @@ set25/            ← 25세트 (2문제, 하루치) — 정렬·문자열 (영�
   problems.md
   solution25.py
   test_set25.py
+set26/            ← 26세트 (2문제, 하루치) — 입출력·정렬·문자열 (대회 순위표, 파일 이름 자연 정렬)
+  problems.md
+  solution26.py
+  test_set26.py
 answers/          ← 모범 답안 (다 풀고 나서 확인하세요)
   answer01.py
   answer02.py
@@ -130,6 +134,7 @@ answers/          ← 모범 답안 (다 풀고 나서 확인하세요)
   answer23.py
   answer24.py
   answer25.py
+  answer26.py
 .github/workflows/python-test.yml  ← 자동 채점 설정
 .gitignore        ← 올리지 않을 파일 목록
 ```
