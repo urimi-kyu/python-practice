@@ -171,6 +171,7 @@ cote/
 | [03](cote/day03/README.md) | 여러 줄 입력 파싱, 출력 모으기, 정렬 후 원래 위치 |
 | [04](cote/day04/README.md) | ord/chr, 알파벳 개수 세기, 뒤집어서 비교하기 |
 | [05](cote/day05/README.md) | set으로 중복 제거·빠른 탐색, 이진수·진법 변환 |
+| [06](cote/day06/README.md) | 내림차순·역순 정렬, 딕셔너리 정렬, enumerate·zip |
 
 ---
 
