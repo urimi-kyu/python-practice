@@ -108,6 +108,10 @@ set26/            ← 26세트 (2문제, 하루치) — 입출력·정렬·문�
   problems.md
   solution26.py
   test_set26.py
+set27/            ← 27세트 (2문제, 하루치) — 입출력·정렬·문자열 (통계학, 게임 랭킹 만들기)
+  problems.md
+  solution27.py
+  test_set27.py
 answers/          ← 모범 답안 (다 풀고 나서 확인하세요)
   answer01.py
   answer02.py
@@ -135,6 +139,7 @@ answers/          ← 모범 답안 (다 풀고 나서 확인하세요)
   answer24.py
   answer25.py
   answer26.py
+  answer27.py
 .github/workflows/python-test.yml  ← 자동 채점 설정
 .gitignore        ← 올리지 않을 파일 목록
 ```
