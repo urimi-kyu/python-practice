@@ -112,6 +112,10 @@ set27/            ← 27세트 (2문제, 하루치) — 입출력·정렬·문�
   problems.md
   solution27.py
   test_set27.py
+set28/            ← 28세트 (2문제, 하루치) — 구현·시뮬레이션 (달팽이 배열에서 숫자 찾기, 벽에 부딪히면 오른쪽으로 도는 로봇)
+  problems.md
+  solution28.py
+  test_set28.py
 answers/          ← 모범 답안 (다 풀고 나서 확인하세요)
   answer01.py
   answer02.py
@@ -140,6 +144,7 @@ answers/          ← 모범 답안 (다 풀고 나서 확인하세요)
   answer25.py
   answer26.py
   answer27.py
+  answer28.py
 .github/workflows/python-test.yml  ← 자동 채점 설정
 .gitignore        ← 올리지 않을 파일 목록
 ```
