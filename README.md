@@ -183,6 +183,7 @@ cote/
 | [05](cote/day05/README.md) | set으로 중복 제거·빠른 탐색, 이진수·진법 변환 |
 | [06](cote/day06/README.md) | 내림차순·역순 정렬, 딕셔너리 정렬, enumerate·zip |
 | [07](cote/day07/README.md) | 2차원 리스트 만들기, 행·열 접근, 얕은 복사의 함정 |
+| [08](cote/day08/README.md) | 방향 배열 dr/dc, 범위 검사, 이웃 칸 다루기 |
 
 ---
 
