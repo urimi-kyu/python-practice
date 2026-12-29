@@ -1,26 +1,56 @@
 # 코테 문법 Day 04 연습 — 문제 설명은 README.md 를 보세요.
 # 각 함수의 `pass`를 지우고 코드를 작성한 뒤, 이 파일을 실행하면 채점 결과가 나옵니다.
 
-
+from collections import Counter
 def shift_letters(s, k):
     """1. 영어 알파벳만 k칸 뒤로 밀기 (z 다음은 a, 대소문자 유지, 다른 글자는 그대로, k는 음수·큰 값 가능)"""
-    pass
+    result = []
+    for ch in s:
+        if 'a' <= ch <= 'z':
+            result.append(chr(ord('a') + (ord(ch)-ord('a') + k) % 26))
+        elif "A" <= ch <= 'Z':
+            result.append(chr(ord('A') + (ord(ch)-ord('A') + k) % 26))
+        else:
+            result.append(ch)
+    return "".join(result)
 
 
 def alpha_counts(s):
     """2. 영어 소문자 a~z의 개수를 길이 26 리스트로 (0번 칸이 a, 소문자 아닌 글자는 세지 않음)"""
-    pass
+    counts = [0] * 26
+    for ch in s:
+        if 'a' <= ch <='z':
+            counts[ord(ch)-ord('a')] += 1
+    return counts
 
 
 def is_clean_palindrome(s):
     """3. 영어 알파벳·숫자만 남기고 대소문자 무시했을 때 앞뒤가 같으면 True (남는 글자가 없으면 True)"""
-    pass
+    result = []
+    for ch in s.lower():
+        if 'a' <= ch <= 'z':
+            result.append(ch)
+        elif ch in '0123456789':
+            result.append(ch)
+    if result[::-1] == result:
+        return True
+    else:
+        return False
 
 
 def rank_letters(s):
     """4. 영어 소문자를 많이 나온 순(같으면 알파벳순)으로 "글자=개수"를 공백으로 이은 문자열 (Day 01·02 복습)"""
-    pass
-
+    result = []
+    for ch in s:
+        if 'a' <= ch <= 'z':
+            result.append(ch)
+    cnt = Counter(result)
+    que = sorted(cnt,key = lambda X:(-cnt[X],X))
+    answer = []
+    for key in que:
+        line = f"{key}={cnt[key]}"
+        answer.append(line)
+    return " ".join(answer)
 
 
 # ---------------- 채점 (아래는 고치지 않아도 됩니다) ----------------

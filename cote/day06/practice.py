@@ -4,22 +4,34 @@
 
 def top_k(nums, k):
     """1. 큰 수부터 k개를 큰 순서대로 담은 새 리스트 (k가 길이보다 크면 전부)"""
-    pass
+    return sorted(nums,reverse=True)[:k]
 
 
 def sort_players(players):
     """2. (이름, 점수) 리스트를 점수 내림차순, 점수가 같으면 이름이 사전순으로 뒤인 사람 먼저 정렬한 새 리스트"""
-    pass
+    return sorted(players,key = lambda X:(X[1],X[0]),reverse= True)
 
 
 def competition_rank(scores):
     """3. 입력 순서 그대로 각 점수의 등수 리스트 (동점은 같은 등수, 다음 등수는 인원수만큼 건너뜀)"""
-    pass
+    result = sorted(scores,reverse=True)
+    answer = {}
+    for idx,score in enumerate(result,1):
+        if score not in answer:
+            answer[score] = idx
+    dap = []
+    for score in scores:
+        dap.append(answer[score])
+    return dap
 
 
 def word_list(text):
     """4. 영어 소문자로만 된 단어를 중복 없이, 긴 단어 먼저 / 같으면 사전순으로 정렬한 리스트 (Day 01·04·05 복습)"""
-    pass
+    A = set()
+    for word in text.split():
+        if all('a'<=ch<='z' for ch in word):
+            A.add(word)
+    return sorted(A,key = lambda X: (-len(X),X))
 
 
 # ---------------- 채점 (아래는 고치지 않아도 됩니다) ----------------

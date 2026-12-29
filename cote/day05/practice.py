@@ -1,25 +1,42 @@
 # 코테 문법 Day 05 연습 — 문제 설명은 README.md 를 보세요.
 # 각 함수의 `pass`를 지우고 코드를 작성한 뒤, 이 파일을 실행하면 채점 결과가 나옵니다.
 
-
+from collections import Counter
 def dedupe_keep_order(nums):
     """1. 처음 나온 순서를 지키면서 중복을 없앤 새 리스트"""
-    pass
+    seen = set()
+    result = []
+    for k in nums:
+        if k not in seen:
+            seen.add(k)
+            result.append(k)
+    return result
 
 
 def sort_by_ones(nums):
     """2. 2진수에서 1의 개수가 적은 순, 같으면 값이 작은 순으로 정렬한 새 리스트"""
-    pass
+    return sorted(nums,key = lambda X: (bin(X).count("1"),X))
 
 
 def convert_base(s, a, b):
-    """3. a진법 문자열 s를 b진법 문자열로 (2 <= a, b <= 16, 10~15는 대문자 A~F, 0이면 "0")"""
-    pass
+    num = int(s, a)                    # 1) a진법 문자열 → 10진수 정수
+    if num == 0:
+        return "0"                     # 0은 아래 반복문이 돌지 않아서 따로 처리해요
+
+    digits = "0123456789ABCDEF"        # 나머지 → 글자 (10~15는 A~F)
+    result = []
+    while num > 0:                     # 2) 10진수 → b진법
+        result.append(digits[num % b]) # 나머지가 가장 낮은 자리예요
+        num //= b
+    return "".join(result[::-1])       # 나머지는 낮은 자리부터 쌓여서 뒤집어요
 
 
 def common_letters(a, b):
     """4. 두 문자열에서 영어 소문자만 보고, 각 글자를 두 쪽 개수 중 작은 만큼 알파벳순으로 이은 문자열 (Day 01·04 복습)"""
-    pass
+    A = Counter(ch for ch in a if 'a' <= ch <= 'z')
+    B = Counter(ch for ch in b if 'a' <= ch <= 'z')
+    c = A & B
+    return "".join(sorted(c.elements()))
 
 
 # ---------------- 채점 (아래는 고치지 않아도 됩니다) ----------------

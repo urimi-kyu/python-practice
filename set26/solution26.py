@@ -6,7 +6,7 @@
 def rank_players(records):
     """1. "이름 푼문제수 벌점" 기록들로 순위표 만들기 (문제 많이 → 벌점 적게, 같으면 공동 순위, 공동 순위는 이름 사전순)
     (예: ["alice 3 100", "bob 3 90", "carol 2 50"] -> ["1 bob", "2 alice", "3 carol"])"""
-    pass
+    
 
 
 def natural_sort(files):

@@ -4,17 +4,23 @@
 
 def make_grid(n, m, value):
     """1. n행 m열, 모든 칸이 value인 2차원 리스트 (행끼리 서로 영향을 주면 안 됨)"""
-    pass
+    return [[value] * m for _ in range(n)]
 
 
 def add_grids(a, b):
     """2. 같은 크기의 두 격자를 같은 칸끼리 더한 새 격자 (a, b는 바꾸지 않기)"""
-    pass
+    row = len(a)
+    col = len(a[0])
+    c = [[0] * col for _ in range(row)]
+    for i in range(row):
+        for j in range(col):
+            c[i][j] = a[i][j] + b[i][j]
+    return c
 
 
 def mirror(grid):
     """3. 각 행을 좌우로 뒤집은 새 격자 (원본 grid는 바뀌면 안 됨)"""
-    pass
+    
 
 
 def rank_rows(grid):

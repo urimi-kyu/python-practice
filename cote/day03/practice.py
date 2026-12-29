@@ -4,22 +4,34 @@
 
 def parse_pairs(text):
     """1. 첫 줄 N, 다음 N줄의 정수 두 개를 (a, b) 튜플 리스트로 돌려주기 (남는 빈 줄·공백은 무시)"""
-    pass
+    result = text.split("\n")
+    answer = []
+    for i in range(int(result[0])):
+        a,b = map(int,result[i+1].split())
+        answer.append((a,b))
+    return answer
 
 
 def format_rows(grid):
     """2. 2차원 정수 리스트를 한 행당 한 줄, 숫자는 공백 하나로 이은 문자열로 (마지막에 줄바꿈 없음, 빈 리스트는 "")"""
-    pass
+    result = []
+    for row in grid:
+        result.append(" ".join(map(str,row)))
+    return "\n".join(result)
 
 
 def sorted_indices(nums):
     """3. 오름차순으로 세웠을 때 각 원소의 원래 칸 번호(0부터)를 순서대로 (동점은 칸 번호 작은 것이 먼저)"""
-    pass
+    return sorted(range(len(nums)),key = lambda X: nums[X])
 
 
 def top_names(lines, k):
     """4. "이름 점수 점수 ..." 줄들에서 점수 합 큰 순(같으면 이름순) 앞의 k명 이름 리스트 (Day 01·02 복습)"""
-    pass
+    answer = {}
+    for line in lines:
+        result = line.split()
+        answer[str(result[0])] = sum(map(int,result[1:]))
+    return sorted(answer, key = lambda X: (-answer[X],X))[:k]
 
 
 

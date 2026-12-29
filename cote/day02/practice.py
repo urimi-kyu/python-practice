@@ -5,22 +5,41 @@ from collections import Counter  # 4번에서 쓸 수 있어요
 
 def is_palindrome(s):
     """1. 양쪽 공백을 지우고 소문자로 바꾼 뒤, 앞뒤로 읽어도 같으면 True (빈 문자열은 True)"""
-    pass
+    t = s.lower().strip()
+    if t[::-1] == t:
+        return True
+    else:
+        return False
 
 
 def count_overlap(s, sub):
     """2. s 안에 sub가 겹치는 경우까지 포함해 몇 번 나오는지 (sub는 비어 있지 않음)"""
-    pass
-
+    idx = 0
+    answer = 0
+    while(True):
+        idx = s.find(sub,idx)
+        if idx == -1:
+            return answer
+        answer += 1
+        idx += 1
 
 def rank_students(students):
     """3. (이름, 점수) 리스트를 점수 높은 순으로, 동점은 입력 순서 그대로 정렬해 돌려주기"""
-    pass
+    return sorted(students,key = lambda X: (-X[1]))
+
 
 
 def top_two_letters(s):
     """4. 영어 알파벳만 대소문자 구분 없이 세어 많이 나온 순(같으면 알파벳순) 최대 두 글자를 소문자로 이어 붙이기, 없으면 "" (Day 01 복습)"""
-    pass
+    cnt = Counter(ch for ch in s.lower() if 'a' <=ch <= 'z')
+    result = sorted(cnt,key = lambda X:(-cnt[X],X))
+    if len(result) >=1:
+        return "".join(result[:2])
+    else:
+        return ""
+
+
+
 
 
 
