@@ -116,6 +116,10 @@ set28/            ← 28세트 (2문제, 하루치) — 구현·시뮬레이션 
   problems.md
   solution28.py
   test_set28.py
+set29/            ← 29세트 (2문제, 하루치) — 구현·시뮬레이션 (상자 돌리고 돌 떨어뜨리기, 봄버맨)
+  problems.md
+  solution29.py
+  test_set29.py
 answers/          ← 모범 답안 (다 풀고 나서 확인하세요)
   answer01.py
   answer02.py
@@ -145,6 +149,7 @@ answers/          ← 모범 답안 (다 풀고 나서 확인하세요)
   answer26.py
   answer27.py
   answer28.py
+  answer29.py
 .github/workflows/python-test.yml  ← 자동 채점 설정
 .gitignore        ← 올리지 않을 파일 목록
 ```
