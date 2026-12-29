@@ -8,24 +8,27 @@ def make_grid(n, m, value):
 
 
 def add_grids(a, b):
-    """2. 같은 크기의 두 격자를 같은 칸끼리 더한 새 격자 (a, b는 바꾸지 않기)"""
-    row = len(a)
-    col = len(a[0])
-    c = [[0] * col for _ in range(row)]
-    for i in range(row):
-        for j in range(col):
-            c[i][j] = a[i][j] + b[i][j]
-    return c
+    if a:
+        row = len(a)
+        col = len(a[0])
+        c = [[0] * col for _ in range(row)]
+        for i in range(row):
+            for j in range(col):
+                c[i][j] = a[i][j] + b[i][j]
+        return c
+    return []
+    
+
 
 
 def mirror(grid):
     """3. 각 행을 좌우로 뒤집은 새 격자 (원본 grid는 바뀌면 안 됨)"""
-    
+    return [row[::-1] for row in grid]
 
 
 def rank_rows(grid):
     """4. 행의 합이 큰 순서대로 행 번호(0부터) 리스트, 합이 같으면 번호가 작은 행 먼저 (Day 01·06 복습)"""
-    pass
+    return sorted(range(len(grid)),key = lambda X: (-sum(grid[X]),X))
 
 
 # ---------------- 채점 (아래는 고치지 않아도 됩니다) ----------------
