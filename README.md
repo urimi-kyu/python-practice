@@ -120,6 +120,10 @@ set29/            ← 29세트 (2문제, 하루치) — 구현·시뮬레이션 
   problems.md
   solution29.py
   test_set29.py
+set30/            ← 30세트 (2문제, 하루치) — 구현·시뮬레이션 (몇 번째 부름에 빙고가 완성될까, 로봇 충돌 시뮬레이션)
+  problems.md
+  solution30.py
+  test_set30.py
 answers/          ← 모범 답안 (다 풀고 나서 확인하세요)
   answer01.py
   answer02.py
@@ -150,6 +154,7 @@ answers/          ← 모범 답안 (다 풀고 나서 확인하세요)
   answer27.py
   answer28.py
   answer29.py
+  answer30.py
 .github/workflows/python-test.yml  ← 자동 채점 설정
 .gitignore        ← 올리지 않을 파일 목록
 ```
