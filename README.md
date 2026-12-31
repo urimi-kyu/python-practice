@@ -195,6 +195,7 @@ cote/
 | [07](cote/day07/README.md) | 2차원 리스트 만들기, 행·열 접근, 얕은 복사의 함정 |
 | [08](cote/day08/README.md) | 방향 배열 dr/dc, 범위 검사, 이웃 칸 다루기 |
 | [09](cote/day09/README.md) | 전치·회전 zip(*grid), divmod, 모듈러 회전 |
+| [10](cote/day10/README.md) | 격자 복사와 동시 갱신, 8방향, 한 턴씩 시뮬레이션 |
 
 ---
 
