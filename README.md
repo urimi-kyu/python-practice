@@ -124,6 +124,10 @@ set30/            ← 30세트 (2문제, 하루치) — 구현·시뮬레이션 
   problems.md
   solution30.py
   test_set30.py
+set31/            ← 31세트 (2문제, 하루치) — 구현·시뮬레이션 (오목 승부 가리기, 사과 먹는 뱀)
+  problems.md
+  solution31.py
+  test_set31.py
 answers/          ← 모범 답안 (다 풀고 나서 확인하세요)
   answer01.py
   answer02.py
@@ -155,6 +159,7 @@ answers/          ← 모범 답안 (다 풀고 나서 확인하세요)
   answer28.py
   answer29.py
   answer30.py
+  answer31.py
 .github/workflows/python-test.yml  ← 자동 채점 설정
 .gitignore        ← 올리지 않을 파일 목록
 ```
