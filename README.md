@@ -128,6 +128,10 @@ set31/            ← 31세트 (2문제, 하루치) — 구현·시뮬레이션 
   problems.md
   solution31.py
   test_set31.py
+set32/            ← 32세트 (2문제, 하루치) — 구현·시뮬레이션 (색종이로 만든 모양의 둘레, 주사위 굴리기)
+  problems.md
+  solution32.py
+  test_set32.py
 answers/          ← 모범 답안 (다 풀고 나서 확인하세요)
   answer01.py
   answer02.py
@@ -160,6 +164,7 @@ answers/          ← 모범 답안 (다 풀고 나서 확인하세요)
   answer29.py
   answer30.py
   answer31.py
+  answer32.py
 .github/workflows/python-test.yml  ← 자동 채점 설정
 .gitignore        ← 올리지 않을 파일 목록
 ```
