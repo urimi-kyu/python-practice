@@ -201,6 +201,7 @@ cote/
 | [08](cote/day08/README.md) | 방향 배열 dr/dc, 범위 검사, 이웃 칸 다루기 |
 | [09](cote/day09/README.md) | 전치·회전 zip(*grid), divmod, 모듈러 회전 |
 | [10](cote/day10/README.md) | 격자 복사와 동시 갱신, 8방향, 한 턴씩 시뮬레이션 |
+| [11](cote/day11/README.md) | 격자 입출력, 방향 돌리기(d±1)%4, 방문 좌표 set |
 
 ---
 
